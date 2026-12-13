@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/art.js"></script>
+<script src="js/main.js"></script>
+<title>Contact | Selamawit Gold & Diamonds</title>
+<meta name="description" content="Selamawit Gold & Diamonds: fine diamonds and gold jewelry. Browse online, visit our showroom.">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+<main>
+  <section class="page-hero"><div class="container">
+    <h1 data-i18n="contact.title"></h1><p data-i18n="contact.text"></p>
+  </div></section>
+  <div class="container contact-wrap">
+    <form class="form" id="contact-form">
+      <div class="row">
+        <label><span data-i18n="form.name"></span><input id="f-name" required></label>
+        <label><span data-i18n="form.phone"></span><input id="f-phone" type="tel"></label>
+      </div>
+      <div class="row">
+        <label><span data-i18n="form.interest"></span><select id="f-interest"></select></label>
+        <label><span data-i18n="form.date"></span><input id="f-date" type="date"></label>
+      </div>
+      <label><span data-i18n="form.message"></span><textarea id="f-message" rows="5"></textarea></label>
+      <button class="btn btn-whatsapp" type="submit" id="f-submit"></button>
+    </form>
+    <div id="contact-side"></div>
+  </div>
+</main>
+<div id="site-footer"></div>
+</body></html>
